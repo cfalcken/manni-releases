@@ -1,5 +1,12 @@
 # Release Notes
 
+## Version 1.2 – 26.12.2026
+
+- **Neue Seite „Übersicht“:** Manni startet jetzt mit deinen wichtigsten Diagrammen. Welche das sind, wählst du in den Berichten unter Anpassen → Diagramm. Auf der Übersicht lassen sie sich verschieben.
+- **Korrekturen bei Import und Berichten**
+
+**Hinweise:** Version 1.2 stellt die Manni-Datei beim Öffnen auf ein neues Format um. Version 1.1 kann sie danach nicht mehr öffnen. Die Korrekturen beim Import wirken erst nach einem erneuten Import aus Microsoft Money.
+
 ## Version 1.1 – 24.12.2026
 
 - **Rechnungen aus Paperless-ngx:** Manni findet zu einer Buchung passende Rechnungen nach Betrag, Empfänger und Datum. Nach Bestätigung werden sie mit der Buchung verknüpft, die dann eine Büroklammer zeigt. Manni liest in Paperless nur und ändert dort nichts. Einrichten unter Einstellungen → Paperless.
