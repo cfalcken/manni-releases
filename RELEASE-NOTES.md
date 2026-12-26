@@ -1,5 +1,14 @@
 # Release Notes
 
+## Version 1.3 – 26.12.2026
+
+- **Neue Seite „Verträge“:** Manni erkennt regelmäßige Zahlungen wie Versicherungen und Abos und zeigt Kosten pro Jahr und Preisänderungen. Dazu gibt es den Bericht „Verträge nach Jahren“.
+- **Neuer Bericht „Gesundheitsausgaben mit Erstattungen“:** Er ordnet Erstattungen den passenden Ausgaben zu und zeigt den Eigenanteil. Dafür muss im Verwendungszweck der Erstattung „Datum - Betrag“ der Ausgabe stehen.
+- **Suche mit mehreren Kriterien**, auch nach Zeitraum und Konto
+- **Büroklammer in Buchungslisten:** Auch Berichte zeigen jetzt verknüpfte Belege aus Paperless; ein Klick öffnet sie.
+
+**Hinweis:** Version 1.3 stellt die Manni-Datei beim Öffnen auf ein neues Format um. Version 1.2 kann sie danach nicht mehr öffnen.
+
 ## Version 1.2 – 26.12.2026
 
 - **Neue Seite „Übersicht“:** Manni startet jetzt mit deinen wichtigsten Diagrammen. Welche das sind, wählst du in den Berichten unter Anpassen → Diagramm. Auf der Übersicht lassen sie sich verschieben.
